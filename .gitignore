@@ -1,0 +1,27 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+*.pem
+
+# GenLayer test artifacts / python
+artifacts/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Tooling
+.DS_Store
+*.log
+
+# Private build guide — must never enter the repo
+GENLAYER-APP-GUIDE.md
+.vscode/

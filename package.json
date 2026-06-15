@@ -1,0 +1,14 @@
+{
+  "name": "fact-check-registry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "test": "pytest -q",
+    "lint:contract": "genvm-lint check contracts/fact_check_registry.py"
+  },
+  "dependencies": {
+    "genlayer-js": "latest",
+    "dotenv": "latest"
+  }
+}
